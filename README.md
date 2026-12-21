@@ -26,9 +26,14 @@ arguments:
 - `subtitle`: Subtitle of the document
 - `icon`: Image that appears next to the title
 - `column-number`: Number of columns
-- `fill-color` : rgb color of filled rows (defaults to `#F2F2F2`)
-- `stroke-color` rgb color of the stroke under each heading (defaults to
-  `#21222C`)
+- `fill-color` : rgb color of filled rows (defaults to `#F2F2F2`, or `#272C3B`
+  in the modern theme)
+- `stroke-color` rgb color of the stroke under each heading, or of the lines
+  between rows in the modern theme (defaults to `#21222C`, or `#3A3F4F` in the
+  modern theme)
+- `theme`: `"classic"` (default) or `"modern"`. The modern theme puts each
+  table in a rounded box with a colored tab header, cycling through blue, red,
+  orange, green and purple accents.
 
 The `theader` function is a wrapper around the `table.header` function that
 creates a header and takes `colspan` as argument to span the header across
@@ -58,3 +63,8 @@ show rule like this at the top of your file:
   [Closing the program], [Type `:q`], [You can also type `QQ`]
 )
 ```
+
+## Credits
+
+The `modern` theme is based on the
+[sysxplore cheatsheets](https://x.com/sysxplore/status/1856388484627607596).
