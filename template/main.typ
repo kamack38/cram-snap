@@ -1,4 +1,4 @@
-#import "../lib.typ": cram-snap, theader
+#import "@preview/cram-snap:0.3.0": cram-snap, theader
 
 #set page(
   paper: "a4",
